@@ -4,7 +4,7 @@ Ride one street from Monday to Sunday and deliver the morning paper. Get it to e
 
 ![The Paper Route](screenshots/hero.png)
 
-**[Play in your browser](https://kybamboo.github.io/paper-route/)**, or download `paper-route.html` and open it. It's one file with nothing to install.
+**[Play in your browser](https://kybamboo.github.io/The-Paper-Route/paper-route.html)**, or download `paper-route.html` and open it. It's one file with nothing to install.
 
 ## How to play
 
